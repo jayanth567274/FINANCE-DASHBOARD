@@ -1,29 +1,105 @@
-# Finance Dashboard
-  
-This is a project built with [Chef](https://chef.convex.dev) using [Convex](https://convex.dev) as its backend.
- You can find docs about Chef with useful information like how to deploy to production [here](https://docs.convex.dev/chef).
-  
-This project is connected to the Convex deployment named [`honorable-mockingbird-963`](https://dashboard.convex.dev/d/honorable-mockingbird-963).
-  
-## Project structure
-  
-The frontend code is in the `app` directory and is built with [Vite](https://vitejs.dev/).
-  
-The backend code is in the `convex` directory.
-  
-`npm run dev` will start the frontend and backend servers.
+# 💰 Finance Dashboard (React)
 
-## App authentication
+A modern and responsive **Finance Dashboard** built using React. This project helps users track financial data, visualize trends, and manage expenses efficiently with a clean UI.
 
-Chef apps use [Convex Auth](https://auth.convex.dev/) with Anonymous auth for easy sign in. You may wish to change this before deploying your app.
+---
 
-## Developing and deploying your app
+## 🚀 Features
 
-Check out the [Convex docs](https://docs.convex.dev/) for more information on how to develop with Convex.
-* If you're new to Convex, the [Overview](https://docs.convex.dev/understanding/) is a good place to start
-* Check out the [Hosting and Deployment](https://docs.convex.dev/production/) docs for how to deploy your app
-* Read the [Best Practices](https://docs.convex.dev/understanding/best-practices/) guide for tips on how to improve you app further
+* 📊 Interactive dashboard with charts and analytics
+* 💵 Track income, expenses, and balance
+* 📈 Data visualization using charts (bar, line, pie)
+* 🔍 Filter and search transactions
+* 📱 Fully responsive design
+* ⚡ Fast performance with React
 
-## HTTP API
+---
 
-User-defined http routes are defined in the `convex/router.ts` file. We split these routes into a separate file from `convex/http.ts` to allow us to prevent the LLM from modifying the authentication routes.
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js
+* **Styling:** CSS / Tailwind CSS 
+* **Charts:** Chart.js / Recharts 
+* **Build Tool:** Vite / Create React App
+
+---
+
+## 📂 Project Structure
+
+```
+finance-dashboard/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+│
+│── public/
+│── package.json
+│── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/jayanth567274/FINANCE-DASHBOARD.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd FINANCE-DASHBOARD
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+(Add your project screenshots here)
+
+---
+
+## 🌟 Future Improvements
+
+* Add authentication (login/signup)
+* Connect to backend (Node.js / Firebase)
+* Real-time data updates
+* Export reports (PDF/Excel)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork the repo and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+* Your Name
+* GitHub: https://github.com/jayanth567274
+
+---
